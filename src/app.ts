@@ -1,4 +1,5 @@
 import express from "express";
+import router from "./Routes/index.ts";
 
 
 const app = express()
@@ -22,6 +23,9 @@ app.get("/health-check",(_req,res) => {
         
     }
 })
+
+//routes
+app.use("/", router);
 
 
 export {app}
